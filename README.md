@@ -8,6 +8,7 @@ A simple Geometry Dash mod that offers useful hacks for **Windows** and **Androi
 - Interface hacks (hide pause button, no menu transition, show FPS) soon!
 - Game hacks (unlock icons, colors, music customizer, and more)
 - Level hacks (unlock main levels, disable shaders, instant complete, and more)
+- And more!
 
 ## Supported Platforms
 
@@ -37,15 +38,10 @@ A simple Geometry Dash mod that offers useful hacks for **Windows** and **Androi
 
 > **You must own Geometry Dash.** The app will not work without a legal copy of the game.
 
-1. Pick the version that matches your device:
-   - **64-bit** (`arm64-v8a`): most modern phones
-   - **32-bit** (`armeabi-v7a`): older phones
-2. Download the matching `.apk` from the releases page.
-3. Install it on your Android device.
-4. Open the game and go to the options menu to access the hacks.
-
-Not sure which one you need? Try the 64-bit version first. If it won't install or open, use the 32-bit version.
-
+1. Download the `.apk` from the releases page. (This supports both 32bit and 64bit)
+2. Install it on your Android device.
+3. Open the game and go to the options menu to access the hacks.
+4. 
 ## Warning
 
 - Make sure you own a legal copy of Geometry Dash before downloading this mod.
